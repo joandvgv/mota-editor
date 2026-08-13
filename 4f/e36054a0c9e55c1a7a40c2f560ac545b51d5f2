@@ -1,0 +1,32 @@
+src/ui/components/TabMenu.tsx
+  s_73914fc6f55153::t_d614f00de3f060 124-127,140
+src/ui/components/TabBar.tsx
+  s_73914fc6f55153::t_d619995e381078 67-70,72-74
+  s_73914fc6f55153::t_0e15c059d5a8e1 7
+src/core/usecases/restoreWorkspace.test.ts
+  s_73914fc6f55153::t_d49c0359036e45 278-295
+src/core/usecases/worktrees.ts
+  s_73914fc6f55153::t_1ffb9e6874dbb4 102-105,107-112
+src/ui/useDragReorder.ts
+  s_73914fc6f55153::t_77cfb218bd90b7 40-43
+  s_73914fc6f55153::t_1a2884e3e1345e 6-10
+src/core/usecases/restoreWorkspace.ts
+  s_73914fc6f55153::t_b187f4bd2ebbf4 6
+  s_73914fc6f55153::t_bdb09aec4da021 42-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "4fe36054a0c9e55c1a7a40c2f560ac545b51d5f2",
+  "prompts": {},
+  "sessions": {
+    "s_73914fc6f55153": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9960408-e508-40a8-8f8b-06e5ce68ab9e",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

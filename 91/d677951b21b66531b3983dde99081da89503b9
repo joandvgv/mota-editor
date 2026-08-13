@@ -1,0 +1,21 @@
+src/core/usecases/worktrees.ts
+  s_73914fc6f55153::t_cb02a8cbf0997c 100-110
+src/core/usecases/worktrees.test.ts
+  s_73914fc6f55153::t_206a28124cde6e 367-407
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "91d677951b21b66531b3983dde99081da89503b9",
+  "prompts": {},
+  "sessions": {
+    "s_73914fc6f55153": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9960408-e508-40a8-8f8b-06e5ce68ab9e",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

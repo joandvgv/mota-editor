@@ -1,0 +1,25 @@
+src/ui/components/TabBar.tsx
+  s_73914fc6f55153::t_a71d0c0abdd9d2 38
+  s_73914fc6f55153::t_768de428be5eb8 85
+  s_73914fc6f55153::t_8a2518774aa015 74
+  s_73914fc6f55153::t_b39335c84163be 44-47
+  s_73914fc6f55153::t_608cc2707175a7 3
+  s_73914fc6f55153::t_b5748470af1027 54-55
+  s_73914fc6f55153::t_9752943a6b183e 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "93ab773bfea73ef6ee1902c6c676d48354e2e33f",
+  "prompts": {},
+  "sessions": {
+    "s_73914fc6f55153": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9960408-e508-40a8-8f8b-06e5ce68ab9e",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

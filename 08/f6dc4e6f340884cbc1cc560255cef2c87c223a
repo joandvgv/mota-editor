@@ -1,0 +1,24 @@
+src/core/state/appState.test.ts
+  s_73914fc6f55153::t_eb547f782cc9d9 302-332
+src/core/state/appState.ts
+  s_73914fc6f55153::t_d47e14b11a12a6 23
+  s_73914fc6f55153::t_15f9747b5ed68b 254-255
+  s_73914fc6f55153::t_316a840e6a8c7e 520-539
+  s_73914fc6f55153::t_f20e55b26b72d0 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "08f6dc4e6f340884cbc1cc560255cef2c87c223a",
+  "prompts": {},
+  "sessions": {
+    "s_73914fc6f55153": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9960408-e508-40a8-8f8b-06e5ce68ab9e",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

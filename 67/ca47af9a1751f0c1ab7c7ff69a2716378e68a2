@@ -1,0 +1,27 @@
+src/core/entities/project.test.ts
+  s_73914fc6f55153::t_13ccce2ccb222f 2-10
+  s_73914fc6f55153::t_9be1d269cf320a 44-73
+src/core/entities/project.ts
+  s_73914fc6f55153::t_13bff208a9ca1a 63-82
+  s_73914fc6f55153::t_6b6d53a80ab92c 137
+  s_73914fc6f55153::t_5552581533dcae 110-111
+  s_73914fc6f55153::t_1a875176fba62b 14-20
+  s_73914fc6f55153::t_bbfa8611452a12 94
+  s_73914fc6f55153::t_01ed9cb95ec140 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "67ca47af9a1751f0c1ab7c7ff69a2716378e68a2",
+  "prompts": {},
+  "sessions": {
+    "s_73914fc6f55153": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9960408-e508-40a8-8f8b-06e5ce68ab9e",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

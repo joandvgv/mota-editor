@@ -1,0 +1,165 @@
+examples/linear/mota-extension.json
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-12
+docs/EXTENSIONS.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-205
+src-tauri/agent-core/src/lib.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 14
+src-tauri/src/commands.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 461-479
+src/ui/components/ExtensionPanel.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-323
+src/ui/App.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 3,17,61-70,89,187-209,244,302-303,369-373
+examples/standup/mota-extension.json
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-25
+src/ui/components/SettingsExtensions.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-179
+docs/CODING_STANDARDS.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 65,79-83
+src/core/usecases/warmSessions.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 4,24
+src-tauri/src/acp_session.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 25
+src/adapters/tauri/tauriGitStatus.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 68-75
+docs/CONTRIBUTING.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 61-67
+src-tauri/src/extension_host.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-1126
+src/adapters/demo/demoAdapters.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 4,17-20,393-400,734,737-939
+  s_205ffcc6ffcfc7::t_802cd0148e771c 940
+src/core/entities/extension.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-260
+src/core/ports/extensionHost.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-82
+src/core/entities/extensionPanels.test.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-182
+docs/ARCHITECTURE.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 110-135
+src/core/entities/command.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-4,11-12,18-19,23-36,40,58,66
+src/core/state/appState.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 13-14,131-138,207-208,233,294-295,371-377,396,402-414,651-665
+  s_205ffcc6ffcfc7::t_d067a9d9565c10 666
+src/core/usecases/startNewChat.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 4,48
+src/ui/components/ChangesPanel.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 22,31-35,41-42,70-71,75-76,87-88,95-96,100-101,108,125,130,133-134,199,209,220,261-263,282-289,296,306-313,320,382-383,389,396,412-413,420-442
+  s_205ffcc6ffcfc7::t_24831ce8b363c6 443-445
+examples/standup/main.js
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-50
+src/ui/components/SettingsModal.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 7,16,25,38,64-69,82,109-113,175-181
+  s_205ffcc6ffcfc7::t_d3d1796e7b27ec 182-183
+src-tauri/agent-core/src/extension.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-980
+src-tauri/src/git.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 32,128-132,140-155,157-170,202-213
+  s_205ffcc6ffcfc7::t_65b2375e362d4a 214
+scripts/architecture.mjs
+  s_205ffcc6ffcfc7::t_5383418480f87b 132-189
+src-tauri/tauri.conf.json
+  s_205ffcc6ffcfc7::t_5383418480f87b 15-16
+.claude/skills/merge-main/SKILL.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-77
+docs/adr/0012-extensions-over-stdio.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-112
+src/core/usecases/extensionPanels.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-70
+src/core/ports/gitPort.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 95-98
+src-tauri/capabilities/default.json
+  s_205ffcc6ffcfc7::t_5383418480f87b 12
+src/core/entities/createExtensionGuide.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-121
+src/core/entities/extensionPanels.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-213
+src/wiring/context.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 6,26,55,63,68,127-130,177,204-231,269,276-277
+src/adapters/tauri/tauriExtensionHost.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-212
+src/core/usecases/sendPrompt.test.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 98
+src/core/usecases/sendPrompt.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 5-8,31,35,94,145-177,204,211-212
+  s_205ffcc6ffcfc7::t_c8dcf1079b78c5 4
+src/core/usecases/gitActions.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1,6-8,14-17,26,32,37-49,52,58-59,66,71-72,74,78,82,87,91-101
+src/core/usecases/listCommands.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 2,10-13,34,40-42
+src/adapters/tauri/tauriNotifications.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 31-35
+examples/linear/main.cjs
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-684
+src-tauri/src/extension_discovery.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-109
+scripts/architecture.test.mjs
+  s_205ffcc6ffcfc7::t_5383418480f87b 138-180,188
+src/ui/components/ChatPanel.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 18-23,29,108-109,153-154,202,233-234,276-281,302-303,305-307,369-370,386,540,551-552,557-558,612-616
+  s_205ffcc6ffcfc7::t_cefb5b9e3a60a0 617-618
+src/ui/styles.css
+  s_205ffcc6ffcfc7::t_5383418480f87b 2309-2430,3651-3653,3661-3662,3686-3716,4198-4204,5045-5275
+src/core/usecases/gitActions.test.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 12,65-70,81-82,84,183-213
+  s_205ffcc6ffcfc7::t_7ea055ff504d75 214
+src/core/ports/notificationPort.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 18-21
+src/ui/components/ActivityBar.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 2-14,16-21,25,27-28,39,42-51,54-56,58-79,82-91
+src/core/usecases/worktrees.test.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 96-97
+src/core/entities/extension.test.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-185
+.claude/skills/create-mota-extension/SKILL.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-141
+README.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 48-70
+  s_205ffcc6ffcfc7::t_42fb8794d8fb5c 44
+  s_205ffcc6ffcfc7::t_4efda26d44ab8f 71
+src/ui/components/TooltipLayer.tsx
+  s_205ffcc6ffcfc7::t_5383418480f87b 40-45,47-51,64,74-81,83,85-88
+docs/adr/0013-declarative-extension-panels.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-83
+src/core/usecases/history.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 17,315,498
+src/core/entities/createExtensionGuide.test.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-27
+src/core/usecases/runExtensionCommand.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-91
+src-tauri/src/fs_confine.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-91
+src-tauri/src/lib.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 10-12,29,64,79,92-93,128-136,150
+src-tauri/agent-core/src/vcs.rs
+  s_205ffcc6ffcfc7::t_5383418480f87b 348-380,693-720
+src/core/entities/gitAction.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-16
+src/ui/openExtensionsFolder.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-21
+src/core/usecases/agentServers.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-26
+src/core/usecases/manageExtensions.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-67
+docs/adr/0014-shell-lines-from-the-composer.md
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-138
+src/core/entities/extensionActions.ts
+  s_205ffcc6ffcfc7::t_5383418480f87b 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "ba2ddbb781b6221ed6736c00bf3728513e2791ba",
+  "prompts": {},
+  "sessions": {
+    "s_205ffcc6ffcfc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82638aa5-c320-4c27-9a70-f90286565e5d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+docs/adr/0013-shell-lines-from-the-composer.md
+  s_205ffcc6ffcfc7::t_d1a83e19f3b57c 102-138
+src/ui/styles.css
+  s_205ffcc6ffcfc7::t_fa731860086f56 4080-4086
+src/core/usecases/shells.test.ts
+  s_205ffcc6ffcfc7::t_4b2bc19a4953ba 405-486
+src/core/entities/shellLine.ts
+  s_205ffcc6ffcfc7::t_759961af30156a 20-34,37
+src/ui/components/Composer.tsx
+  s_205ffcc6ffcfc7::t_d943c990149bf6 31
+  s_205ffcc6ffcfc7::t_992c40986df9a7 112-114
+  s_205ffcc6ffcfc7::t_3fa11f9e661efd 155
+  s_205ffcc6ffcfc7::t_dc50ec7b22d829 351-375
+  s_205ffcc6ffcfc7::t_479a0eccc8931a 395-404
+  s_205ffcc6ffcfc7::t_9e21922b3d2cc0 496-498
+src/ui/App.tsx
+  s_205ffcc6ffcfc7::t_c5fe02340cb681 170
+src/ui/components/ChatPanel.tsx
+  s_205ffcc6ffcfc7::t_7e112874b85dd5 52-55
+  s_205ffcc6ffcfc7::t_352f34824ea97f 651
+src/core/entities/shellLine.test.ts
+  s_205ffcc6ffcfc7::t_6f53b8e49f5a62 2
+  s_205ffcc6ffcfc7::t_cbd0a84b6548fb 42-61
+src/core/usecases/shells.ts
+  s_205ffcc6ffcfc7::t_95806be51390de 125-145
+  s_205ffcc6ffcfc7::t_f18c89cc5a1232 124
+README.md
+  s_205ffcc6ffcfc7::t_6adca9a5d9ae18 44-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "57cf147aa03cd82408b21825eda0014a407c1b4d",
+  "prompts": {},
+  "sessions": {
+    "s_205ffcc6ffcfc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82638aa5-c320-4c27-9a70-f90286565e5d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

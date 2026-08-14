@@ -1,0 +1,19 @@
+src/ui/styles.css
+  s_205ffcc6ffcfc7::t_1b752db591a1d6 4041-4047
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "5cbd4bb7bb51febe261ea8c26fabe1f2bb36763c",
+  "prompts": {},
+  "sessions": {
+    "s_205ffcc6ffcfc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82638aa5-c320-4c27-9a70-f90286565e5d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}

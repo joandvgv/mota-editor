@@ -1,0 +1,63 @@
+src/core/usecases/shells.test.ts
+  s_205ffcc6ffcfc7::t_4aae837844411e 281-376,388-404
+  s_205ffcc6ffcfc7::t_fa1f74a7a27470 377-387
+src/core/usecases/shells.ts
+  s_205ffcc6ffcfc7::t_9f3a4178b2a68c 93-95
+  s_205ffcc6ffcfc7::t_9d3a9ec1c3bc0e 99-137
+  s_205ffcc6ffcfc7::t_7e148e4984e6a6 5-6
+  s_205ffcc6ffcfc7::t_93453d0e6a9ffd 138
+src/core/state/appState.ts
+  s_205ffcc6ffcfc7::t_cf8efa41d8202b 140-147
+  s_205ffcc6ffcfc7::t_1e70407445bfc0 850-858
+  s_205ffcc6ffcfc7::t_d20a8c0762338c 364-368
+src/ui/components/Composer.tsx
+  s_205ffcc6ffcfc7::t_8db39776d1ff7d 449-455
+  s_205ffcc6ffcfc7::t_4f9ca4dc0c146c 541-542
+  s_205ffcc6ffcfc7::t_fa342a583c9fa0 31
+  s_205ffcc6ffcfc7::t_af743d48fe85e1 203-207
+docs/adr/0013-shell-lines-from-the-composer.md
+  s_205ffcc6ffcfc7::t_ce6b1e54610034 1-101
+src/core/entities/shellLine.ts
+  s_205ffcc6ffcfc7::t_51b2815e37e838 1-34
+src/ui/App.tsx
+  s_205ffcc6ffcfc7::t_ff5cb816332417 4,222-232
+src/core/entities/shellLine.test.ts
+  s_205ffcc6ffcfc7::t_c4631d7fed4298 1-51
+src/core/entities/shellSession.ts
+  s_205ffcc6ffcfc7::t_4d85c1daeb6eef 83-100
+  s_205ffcc6ffcfc7::t_69b49ba5a49c1a 82
+src/ui/styles.css
+  s_205ffcc6ffcfc7::t_b90e1eaf5af7a2 4074-4079
+src/ui/components/ChatPanel.tsx
+  s_205ffcc6ffcfc7::t_806c687d0f5ed0 631
+  s_205ffcc6ffcfc7::t_869c56459d0a06 680
+README.md
+  s_205ffcc6ffcfc7::t_42d70484cc7cce 41-45
+src/ui/components/TerminalPanel.tsx
+  s_205ffcc6ffcfc7::t_99ce8d86fd4eff 119-122,124-130
+  s_205ffcc6ffcfc7::t_198efa7f4fa691 47
+  s_205ffcc6ffcfc7::t_f643b92a089195 17-18
+  s_205ffcc6ffcfc7::t_ca7efea09a2254 116-118,123,131
+  s_205ffcc6ffcfc7::t_83956ed158e547 132
+src/core/entities/shellSession.test.ts
+  s_205ffcc6ffcfc7::t_fb231ba04a9a1f 115-117
+  s_205ffcc6ffcfc7::t_f62a64faad917f 5
+  s_205ffcc6ffcfc7::t_220b4a61154cdf 95-114,118-126
+  s_205ffcc6ffcfc7::t_f3f50f9b0601fb 127-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "03dbcf48d96efd94e330bb96cbabd4fa1a6eb7f8",
+  "prompts": {},
+  "sessions": {
+    "s_205ffcc6ffcfc7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82638aa5-c320-4c27-9a70-f90286565e5d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Joan <joan.gil@dialpad.com>"
+    }
+  }
+}
